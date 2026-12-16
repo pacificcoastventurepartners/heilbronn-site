@@ -1,5 +1,5 @@
 {
- "ref": "Computer search, December 2026: four inner points deleted from the D12 Circle n=72 record, then an elite-pool ruin-and-recreate search (exact per-cell LP reinsertion + trust-region SLP), polished by mixed-precision KKT Newton",
- "credit": "Tommy, December 2026",
- "note": "Started from the Circle n=72 record with four inner-ring points removed, improved by ruin-and-recreate moves that re-place points at the best position of their sign cell (exact LP) followed by trust-region sequential linear programming in the unit disk; polished to 100 digits with Newton's method on the 130 active triangles and 6 boundary contacts, then truncated toward zero to 30 decimals and verified exactly."
+  "ref": "AI-assisted computational search by PCVP, December 2026; outer-point seeds from Tommy's PR #527 (n=68 and n=69), originally derived from Nathan Sudermann-Merx's n=72 configuration.",
+  "credit": "PCVP, December 2026",
+  "note": "Rebuilt eight interior points using grid-based sign-cell enumeration, linear programming and randomized combinatorial selection, then optimized all 136 coordinates by sequential linear programming. The new arrangement was recovered from two distinct seeds; all 50,116 triangles and disk constraints were independently verified exactly. Improves PR #527 by 1.4177474%."
 }
