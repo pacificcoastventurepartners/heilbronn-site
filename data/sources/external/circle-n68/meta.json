@@ -1,5 +1,5 @@
 {
- "ref": "Computer search, December 2026: four inner points deleted from the D12 Circle n=72 record, then an elite-pool ruin-and-recreate search (exact per-cell LP reinsertion + trust-region SLP), polished by mixed-precision KKT Newton",
- "credit": "Tommy, December 2026",
- "note": "Started from the Circle n=72 record with four inner-ring points removed, improved by ruin-and-recreate moves that re-place points at the best position of their sign cell (exact LP) followed by trust-region sequential linear programming in the unit disk; polished to 100 digits with Newton's method on the 130 active triangles and 6 boundary contacts, then truncated toward zero to 30 decimals and verified exactly."
+  "ref": "Tommy's configuration from PR #527 (December 2026), with AI-assisted sub-30-decimal linear-programming refinement by PCVP.",
+  "credit": "Tommy and PCVP (precision refinement), December 2026",
+  "note": "Original geometric arrangement and discovery by Tommy; PCVP's AI-assisted numerical refinement increases the exact rational minimum area by approximately 7.5220e-31 in the unit-radius disk, without a new geometric arrangement. All 50,116 triangles and disk constraints were independently verified exactly."
 }
